@@ -7,6 +7,8 @@
 
 
 ## Diagrama conceptual
+[Diagrama sin título.drawio](https://github.com/user-attachments/files/26372686/Diagrama.sin.titulo.drawio)
+
 
 
 ## Preguntas de comprensión
