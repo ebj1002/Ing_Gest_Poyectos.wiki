@@ -1,6 +1,13 @@
 # Capítulo 1: Introducción a Scrum
 
 ## Resumen de contenidos
+La introducción presenta la gestión ágil como una alternativa a la gestión predictiva tradicional. Esta última, heredada de la Revolución Industrial, se basa en planificación detallada, control de costes y cumplimiento de plazos, siendo adecuada en entornos estables. Sin embargo, resulta poco eficaz en contextos actuales caracterizados por incertidumbre, innovación y cambios constantes, como las llamadas “empresas del conocimiento”.
+
+En este escenario surge la agilidad, que prioriza la adaptación continua, la entrega rápida de valor y la capacidad de responder a cambios. Su origen está en la industria del software, especialmente tras la crisis del software y las limitaciones de los modelos basados en procesos. Como reacción, en 2001 se formula el Manifiesto Ágil, que valora más a las personas y su interacción, el producto funcional, la colaboración con el cliente y la adaptación al cambio que los procesos rígidos, la documentación extensa o el seguimiento estricto de planes.
+
+El modelo Scrum se enmarca dentro de esta filosofía ágil. Se caracteriza por el trabajo en equipos autónomos, el desarrollo incremental y la importancia del conocimiento tácito de las personas frente a los procesos. Su origen se vincula a estudios japoneses sobre equipos innovadores y a su posterior aplicación en el desarrollo de software.
+
+La introducción también distingue entre gestión predictiva (desarrollo completo, trabajo secuencial y conocimiento basado en procesos) y gestión evolutiva o ágil (desarrollo incremental, trabajo concurrente y conocimiento basado en las personas). Finalmente, se destaca que Scrum no debe entenderse como un conjunto rígido de reglas, sino como un marco adaptable basado en principios y valores, donde el objetivo es la autogestión de los equipos y la mejora continua.
 
 
 ## Glosario de términos
