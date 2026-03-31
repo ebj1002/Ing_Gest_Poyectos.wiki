@@ -7,7 +7,8 @@
 
 
 ## Diagrama conceptual
-[Diagrama sin título.drawio](https://github.com/user-attachments/files/26372686/Diagrama.sin.titulo.drawio)
+[Diagrama cap1.drawio](https://github.com/user-attachments/files/26372714/Diagrama.cap1.drawio)
+
 
 
 
