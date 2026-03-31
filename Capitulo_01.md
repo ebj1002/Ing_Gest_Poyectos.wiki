@@ -1,13 +1,14 @@
 # Capítulo 1: Introducción a Scrum
 
 ## Resumen de contenidos
-La introducción define la agilidad como una alternativa necesaria a la gestión predictiva tradicional. Mientras que el modelo predictivo —heredado de la Revolución Industrial— se centra en la planificación rígida de plazos y presupuestos en entornos estables, la agilidad es vital para las "empresas del conocimiento" que enfrentan mercados inciertos y cambios rápidos.
+La introducción define la **agilidad** como una alternativa necesaria a la **gestión predictiva** tradicional. Mientras que el modelo predictivo, heredado de la Revolución Industrial, se centra en la planificación rígida de plazos y presupuestos en entornos estables, la agilidad es vital para las "empresas del conocimiento" que enfrentan mercados inciertos y cambios rápidos, cuyos clientes necesitan usar los productos o servicios lo antes posible o mejorarlo de forma continua.
 
-El texto emplea un enfoque dialéctico para explicar que la ingeniería de software surgió en 1968 como una "tesis" que intentaba aplicar procesos industriales al desarrollo de sistemas. La incapacidad de estos modelos para gestionar la creatividad llevó al Manifiesto Ágil (2001) como una "antítesis" necesaria. Este manifiesto establece cuatro valores clave: priorizar a los individuos, el producto que funciona, la colaboración con el cliente y la capacidad de respuesta al cambio sobre los procesos, planes y documentación exhaustiva.
+El texto emplea un enfoque dialéctico para explicar que la ingeniería de software surgió en 1968 como una _**"tesis"**_ que intentaba aplicar ingeniería de procesos industriales al software. La incapacidad de estos modelos para gestionar la creatividad llevó al **Manifiesto Ágil (2001)** como una _**"antítesis"**_ necesaria. Este manifiesto establece cuatro valores clave: priorizar a los individuos, el software que funciona ante la documentación exhaustiva, la colaboración con el cliente y la capacidad de respuesta al cambio sobre los procesos, planes y documentación exhaustiva.
 
-Scrum se presenta como un modelo que fomenta equipos autónomos y una estrategia de desarrollo incremental y concurrente. Se destaca el valor del conocimiento tácito —el talento y la creatividad de las personas— por encima del conocimiento explícito de los procesos.
+Scrum se presenta como un modelo que fomenta equipos autónomos y una estrategia de desarrollo incremental y concurrente. Se destaca el valor del conocimiento tácito (el talento y la creatividad de las personas) por encima del conocimiento explícito de los procesos. La palabra scrum viene del rugby que define a la formación en la que ambos equipos, agazapados, empujan para obtener el balón sin tocarlo con la mano. 
+Esta forma de trabajo surgió en empresas de productos tecnológicos y más tarde se empezó a aplicar también a la industria del software. 
 
-Finalmente, el libro distingue entre prácticas y principios: aunque el marco estándar define roles (como el Scrum Master), artefactos y eventos (como el Sprint), la verdadera agilidad no consiste en seguir reglas ciegamente, sino en confiar en la autogestión y el talento del equipo para generar valor de forma continua
+Finalmente, el libro distingue entre prácticas y principios: aunque el marco estándar define roles (como el Scrum Master), artefactos y eventos (como el Sprint), la verdadera agilidad no consiste en seguir reglas ciegamente, sino en confiar en la autogestión y el talento del equipo para generar valor de forma continua.
 
 ## Glosario de términos
 
