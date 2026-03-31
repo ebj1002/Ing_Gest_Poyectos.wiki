@@ -5,7 +5,7 @@ Somos un equipo de trabajo de la Universidad de Burgos del Grado en Ingeniería 
 ****Nombre de los participantes y referencia al usuario de Github****
 * Esther Benito Juez (@ebj1002)
 * Nayara López de Armentia Corral (@nlc1003)
-* Aurora Real Gutierrez (@arg1081)
+* Aurora Real Gutierrez (@arg1080)
 * Alex Sanz Acebes (@asa1041)
 * Adriana Wöllecke Garrastacho (@awg1001)
 
