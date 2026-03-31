@@ -7,7 +7,7 @@
 
 
 ## Diagrama conceptual
-<img width="452" height="1022" alt="Diagrama Cap1 drawio" src="https://github.com/user-attachments/assets/c2a97e7f-8677-4c01-afa7-efd3e1f40698" />
+<img width="451" height="942" alt="Diagrama CAP1 drawio (1)" src="https://github.com/user-attachments/assets/03ca953c-473c-4121-a690-e833a4e9b461" />
 
 
 
