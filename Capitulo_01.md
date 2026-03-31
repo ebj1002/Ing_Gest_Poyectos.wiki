@@ -11,6 +11,29 @@ Esta forma de trabajo surgió en empresas de productos tecnológicos y más tard
 Finalmente, el libro distingue entre prácticas y principios: aunque el marco estándar define roles (como el Scrum Master), artefactos y eventos (como el Sprint), la verdadera agilidad no consiste en seguir reglas ciegamente, sino en confiar en la autogestión y el talento del equipo para generar valor de forma continua.
 
 ## Glosario de términos
+**Agilidad:** Forma de trabajar que consiste en adaptarse rápido a los cambios en lugar de seguir un plan fijo. Se centra en ir entregando valor poco a poco y en colaborar con el cliente durante todo el proceso.
+
+**Gestión Predictiva:** Modelo de gestión tradicional (heredado de la Revolución Industrial) que se basa en planificar y controlar para cumplir con un presupuesto y unos plazos fijos. El éxito aquí es que el resultado final coincida exactamente con el plan inicial.
+
+**Gestión Evolutiva:** Estrategia que busca entregar lo antes posible un producto mínimo viable. No intenta definir todo al principio, sino que el producto crece y mejora gracias al feedback constante.
+
+**Manifiesto Ágil:** Documento de 2001 que marca la "antítesis" a los modelos rígidos. Establece 4 valores y 12 principios que priorizan a los individuos y al software que funciona por encima de los procesos y la documentación pesada.
+
+**Desarrollo Incremental:** Estrategia donde el producto no se entrega de golpe al final, sino por partes. Se van añadiendo funcionalidades o "incrementos" que el cliente ya puede empezar a usar.
+
+**Desarrollo Iterativo:** Variante del desarrollo incremental que utiliza periodos de tiempo fijos (timeboxing) para producir avances del producto a un ritmo constante.
+
+**Sprint:** Es el nombre que recibe cada iteración dentro del marco de Scrum. Al terminar cada Sprint, el equipo debe presentar una parte del producto que esté terminada y lista para usarse.
+
+**Conocimiento Tácito:** Se refiere al conocimiento personal, basado en la experiencia y el talento de los individuos, que es difícil de formalizar o codificar en manuales. Es el pilar de la calidad en los equipos ágiles.
+
+**Conocimiento Explícito:** Conocimiento codificado en procesos, reglas y herramientas. Es la base de la gestión industrial, donde se cree que la calidad depende del proceso y no tanto de quién lo hace.
+
+**Ingeniería Concurrente:** Forma de trabajo donde se solapan las fases del desarrollo (diseño, análisis, pruebas, etc.) en lugar de realizarlas de forma secuencial, con el fin de ganar velocidad.
+
+**Scrum:** Marco de trabajo ágil que utiliza equipos autónomos para avanzar de forma iterativa y frecuente. Se basa en la creatividad del equipo y en la entrega de resultados en ciclos cortos.
+
+**Equipos Autogestionados:** Grupos de trabajo con autonomía para decidir cómo realizar sus tareas, que comparten conocimiento abiertamente y no dependen de una supervisión jerárquica rígida para operar.
 
 
 ## Diagrama conceptual
