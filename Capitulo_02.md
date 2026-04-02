@@ -1,7 +1,9 @@
-# Resumen
+# Resumen de contenidos 
 
-# Glosarios
+# Glosario de términos
 
-# Diagramas
+# Diagrama conceptual
 
 # Preguntas de comprensión
+
+# Enlaces de interés
