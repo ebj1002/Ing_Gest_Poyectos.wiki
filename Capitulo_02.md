@@ -1,9 +1,11 @@
-# Resumen de contenidos 
+# Capítulo 02: Ciclo de trabajo
 
-# Glosario de términos
+## Resumen de contenidos 
 
-# Diagrama conceptual
+## Glosario de términos
 
-# Preguntas de comprensión
+## Diagrama conceptual
 
-# Enlaces de interés
+## Preguntas de comprensión
+
+## Enlaces de interés
