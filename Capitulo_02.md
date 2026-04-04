@@ -28,7 +28,7 @@ Finalmente, el ciclo se cierra siempre con dos reuniones orientadas puramente a 
 
 > La **Revisión del Sprint** (Review) se centra en el *producto*: se muestra el incremento terminado a los clientes/stakeholders para recibir su feedback. La **Retrospectiva** se centra en el *proceso*: el equipo se reúne a solas para analizar cómo han trabajado juntos y qué pueden mejorar en su metodología para el siguiente Sprint.
 
-> ** 5. ¿Qué significa que en Scrum hay un "solapamiento de fases"?**
+> **5. ¿Qué significa que en Scrum hay un "solapamiento de fases"?**
 
 > Significa que, a diferencia del modelo tradicional en cascada (donde primero se diseña todo, luego se programa y finalmente se prueba), en Scrum estas fases ocurren de forma simultánea. El equipo diseña, construye y prueba pequeñas funcionalidades continuamente durante el mismo Sprint.
 
