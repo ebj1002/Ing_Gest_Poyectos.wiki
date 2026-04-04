@@ -13,18 +13,23 @@ Finalmente, el ciclo se cierra siempre con dos reuniones orientadas puramente a 
 
 ## Preguntas de comprensión
 1. ¿Cuál es la función principal del Product Owner y por qué el texto insiste en que debe ser una sola persona?
+
 **Respuesta:** Su función principal es maximizar el valor del producto y gestionar la Pila del Producto (Product Backlog). Se insiste en que debe ser una sola persona (y no un comité) para asegurar que haya una única visión clara, evitar prioridades contradictorias y agilizar la toma de decisiones.
 
 2. ¿Qué diferencia a un "comprometido" (cerdo) de un "implicado" (gallina) según la fábula del restaurante?
+
 **Respuesta:** En la fábula, el cerdo está "comprometido" porque da su vida (el tocino) para el desayuno, mientras que la gallina solo está "implicada" (aporta los huevos). En Scrum, los "cerdos" son los que hacen el trabajo real y asumen la responsabilidad directa (el Equipo Scrum), mientras que las "gallinas" son los interesados (stakeholders/clientes) que opinan y consultan, pero no ejecutan el trabajo.
 
 3. ¿En qué se diferencia la "Pila del Producto" (Product Backlog) de la "Pila del Sprint" (Sprint Backlog) en cuanto a su contenido y quién la gestiona?
+
 **Respuesta:** La **Pila del Producto** contiene todos los requisitos y mejoras deseadas para el producto a nivel global, y la gestiona en exclusiva el *Product Owner*. La **Pila del Sprint** contiene solo las tareas seleccionadas para desarrollarse durante ese Sprint concreto junto con el plan técnico para lograrlas, y la gestiona únicamente el *Equipo de Desarrollo*.
 
 4. Explica la diferencia de enfoque entre la "Revisión del Sprint" y la "Retrospectiva".
+
 **Respuesta:** La **Revisión del Sprint** (Review) se centra en el *producto*: se muestra el incremento terminado a los clientes/stakeholders para recibir su feedback. La **Retrospectiva** se centra en el *proceso*: el equipo se reúne a solas para analizar cómo han trabajado juntos y qué pueden mejorar en su metodología para el siguiente Sprint.
 
 5. ¿Qué significa que en Scrum hay un "solapamiento de fases"?
+
 **Respuesta:** Significa que, a diferencia del modelo tradicional en cascada (donde primero se diseña todo, luego se programa y finalmente se prueba), en Scrum estas fases ocurren de forma simultánea. El equipo diseña, construye y prueba pequeñas funcionalidades continuamente durante el mismo Sprint.
 </div>
 
