@@ -41,6 +41,8 @@ Finalmente, el ciclo se cierra siempre con dos reuniones orientadas puramente a 
  </div>
 
 ## Diagrama conceptual
+<img width="281" height="1341" alt="diagrama2 drawio" src="https://github.com/user-attachments/assets/818c6fa5-75f7-4bc6-be45-90befff3bcde" />
+
 
 ## Preguntas de comprensión
 <div align="justify">
