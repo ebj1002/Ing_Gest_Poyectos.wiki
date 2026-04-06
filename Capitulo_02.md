@@ -36,6 +36,8 @@ Finalmente, el ciclo se cierra siempre con dos reuniones orientadas puramente a 
 **Scrum Diario (Daily Scrum)**: Reunión breve de sincronización diaria para inspeccionar el progreso hacia el objetivo del sprint e identificar impedimentos.
 
 **Timeboxing**: Técnica de asignar un periodo de tiempo máximo e inamovible a un evento para asegurar el enfoque y el ritmo de avance.
+
+**Feedback**: Es la información estimulante y enriquecedora que se obtiene al observar prototipos o partes terminadas del producto. Este proceso permite anticipar cómo funcionará el resultado final, genera ideas que no eran previsibles al inicio y es fundamental para redefinir o mejorar los requisitos de forma continua durante el desarrollo. En Scrum, este retorno de información se obtiene directamente de la evolución del producto en lugar de depender únicamente de documentos estáticos.
  </div>
 
 ## Diagrama conceptual
