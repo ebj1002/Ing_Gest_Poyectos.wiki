@@ -1,6 +1,8 @@
 # Capítulo 1: Introducción a Scrum
 
 ## Resumen de contenidos
+<div align="justify">
+
 La introducción define la **agilidad** como una alternativa necesaria a la **gestión predictiva** tradicional. Mientras que el modelo predictivo, heredado de la Revolución Industrial, se centra en la planificación rígida de plazos y presupuestos en entornos estables, la agilidad es vital para las "empresas del conocimiento" que enfrentan mercados inciertos y cambios rápidos, cuyos clientes necesitan usar los productos o servicios lo antes posible o mejorarlo de forma continua.
 
 El texto emplea un enfoque dialéctico para explicar que la ingeniería de software surgió en 1968 como una _**"tesis"**_ que intentaba aplicar ingeniería de procesos industriales al software. La incapacidad de estos modelos para gestionar la creatividad llevó al **Manifiesto Ágil (2001)** como una _**"antítesis"**_ necesaria. Este manifiesto establece cuatro valores clave: priorizar a los individuos, el software que funciona ante la documentación exhaustiva, la colaboración con el cliente y la capacidad de respuesta al cambio sobre los procesos, planes y documentación exhaustiva.
@@ -9,8 +11,11 @@ Scrum se presenta como un modelo que fomenta equipos autónomos y una estrategia
 Esta forma de trabajo surgió en empresas de productos tecnológicos y más tarde se empezó a aplicar también a la industria del software. 
 
 Finalmente, el libro distingue entre prácticas y principios: aunque el marco estándar define roles (como el Scrum Master), artefactos y eventos (como el Sprint), la verdadera agilidad no consiste en seguir reglas ciegamente, sino en confiar en la autogestión y el talento del equipo para generar valor de forma continua.
+</div>
 
 ## Glosario de términos
+<div align="justify">
+
 **Agilidad:** Forma de trabajar que consiste en adaptarse rápido a los cambios en lugar de seguir un plan fijo. Se centra en ir entregando valor poco a poco y en colaborar con el cliente durante todo el proceso.
 
 **Gestión Predictiva:** Modelo de gestión tradicional (heredado de la Revolución Industrial) que se basa en planificar y controlar para cumplir con un presupuesto y unos plazos fijos. El éxito aquí es que el resultado final coincida exactamente con el plan inicial.
@@ -34,7 +39,7 @@ Finalmente, el libro distingue entre prácticas y principios: aunque el marco es
 **Scrum:** Marco de trabajo ágil que utiliza equipos autónomos para avanzar de forma iterativa y frecuente. Se basa en la creatividad del equipo y en la entrega de resultados en ciclos cortos.
 
 **Equipos Autogestionados:** Grupos de trabajo con autonomía para decidir cómo realizar sus tareas, que comparten conocimiento abiertamente y no dependen de una supervisión jerárquica rígida para operar.
-
+</div>
 
 ## Diagrama conceptual
 <img width="451" height="942" alt="Diagrama CAP1 drawio (1)" src="https://github.com/user-attachments/assets/03ca953c-473c-4121-a690-e833a4e9b461" />
