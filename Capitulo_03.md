@@ -14,4 +14,25 @@ El marco estándar de Scrum no funciona si no se asienta sobre unos sólidos pri
 ## Preguntas de comprensión
 <div align="justify">
 
+> **1. ¿Cuál es la diferencia semántica entre "Principios" y "Valores" según el texto?**
+
+> 
+
+>**2. Explica la provocadora frase de Schwaber sobre que "Scrum funciona incluso con idiotas". ¿Qué intenta ilustrar sobre el marco de trabajo?**
+
+> 
+
+>**3. ¿Para qué sirve el gráfico Burn Down y qué indica si la línea de avance está muy por encima de la diagonal ideal?**
+
+> 
+
+> **4. Menciona dos alternativas a los "Puntos de Historia" para estimar y por qué algunos equipos prefieren evitarlos.**
+
+> 
+
+> **5. ¿Qué es el WIP (Work In Process) en un tablero Kanban y qué problema intenta prevenir?**
+
+> 
+</div>
+
 ## Enlaces de interés
