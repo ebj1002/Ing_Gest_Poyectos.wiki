@@ -37,10 +37,11 @@ El marco estándar de Scrum no funciona si no se asienta sobre unos sólidos pri
 <div align="justify">
 
 > **1. ¿Cuál es la diferencia semántica entre "Principios" y "Valores" según el texto?**
+
 Según el texto, la diferencia entre ambos conceptos es principalmente funcional.
 Los principios son la base sobre la que se apoyan las prácticas ágiles, es decir, orientan cómo se trabaja en el día a día (por ejemplo, desarrollo incremental o mejora continua).
 
-En cambio, los valores están relacionados con la cultura de la organización, y determinan cómo se comportan las personas y el entorno de trabajo (como la confianza, la claridad o la valoración del talento).
+>En cambio, los valores están relacionados con la cultura de la organización, y determinan cómo se comportan las personas y el entorno de trabajo (como la confianza, la claridad o la valoración del talento).
 
 En resumen, los principios sustentan las prácticas, mientras que los valores sustentan la cultura que permite que esas prácticas funcionen correctamente.
 > 
