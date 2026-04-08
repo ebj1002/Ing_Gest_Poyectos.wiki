@@ -9,6 +9,26 @@ El marco estándar de Scrum no funciona si no se asienta sobre unos sólidos pri
 ## Glosario de términos
 <div align="justify">
 
+**Entrega de valor:** Consiste en proporcionar resultados útiles de forma temprana y continua al cliente. Para lograr esto, es imprescindible que el cliente colabore estrechamente con el equipo y se comparta una visión común. Es importante porque asegura que el proyecto se mantenga siempre enfocado en resolver las necesidades reales de los usuarios.
+
+**Mejora continua:** Es el esfuerzo constante por reflexionar sobre nuestros métodos de trabajo, cuestionando su efectividad para poder adaptarlos y optimizarlos. Esta misma actitud autocrítica se aplica también a los productos que ofrecemos. Su importancia radica en que evita el estancamiento y fomenta la evolución constante tanto del equipo como del resultado final.
+
+**Desarrollo iterativo e incremental:** Significa abandonar la idea de construir el producto basándonos en un plan inicial cerrado y completo. En su lugar, se comienza con un producto "mínimo viable" al que se le van sumando incrementos. Esto es clave porque nos permite adaptarnos a los cambios e imprevistos sin desperdiciar esfuerzo ni recursos.
+
+**Ritmo de trabajo sostenible:** Consiste en mantener una velocidad de desarrollo constante para evitar la "Ley de Parkinson", la cual demuestra que el trabajo se expande hasta agotar el tiempo disponible. Además, previene la presión y el estrés de descubrir los retrasos en el último momento. Resulta fundamental para garantizar el bienestar del equipo y mantener la motivación a largo plazo.
+
+**Atención continua a la excelencia:** Se basa en la aplicación de técnicas que garanticen la máxima calidad técnica de los productos y servicios. Esto es vital porque nos permite anticiparnos a los errores o detectarlos justo en el momento en que ocurren, evitando que los fallos se acumulen y sean difíciles de corregir después.
+
+**Operativa visible:** Consiste en compartir la información con total claridad para fomentar la colaboración y detectar posibles impedimentos a tiempo. Gracias a esto, todo el equipo conoce el estado real del producto y puede aportar ideas. Es esencial para lograr una verdadera transparencia y evitar que alguien del grupo trabaje a ciegas.
+
+**Cadencia y sincronización global:** Es el esfuerzo por predecir la frecuencia de las reuniones y fijar fechas de entrega de manera estable. Este principio cobra especial relevancia cuando es necesario sincronizar los Sprints de varios equipos que trabajan en un mismo proyecto. Su valor reside en que aporta orden y previsibilidad al desarrollo conjunto.
+
+**Personas sobre procesos:** Establece que la inteligencia colectiva del equipo, es decir, su conocimiento tácito, es la principal responsable de la calidad final del producto. Es un principio indispensable porque nos recuerda que el talento, la autonomía y la creatividad aportan muchísimo más valor que el simple seguimiento estricto de normas burocráticas.
+
+**Cultura de empresa:** Es el conjunto de características organizacionales y de gobernanza que pueden terminar acelerando o frenando la implantación de la agilidad. Si la cultura se basa excesivamente en procesos rígidos propios de trabajos industriales, los resultados serán mucho más modestos. Comprender esto es fundamental, ya que ninguna metodología funciona si el entorno penaliza la adaptación y el cambio.
+
+**Valores organizativos:** Son aquellos principios éticos y profesionales que potencian la inteligencia colectiva y garantizan que las prácticas ágiles den frutos reales. Entre ellos destacan la asertividad, la confianza, la valoración del talento, la claridad y el propósito común. Son imprescindibles porque construyen la base de respeto y colaboración que necesita cualquier equipo autónomo.
+
 ## Diagrama conceptual
 <img width="417" height="1300" alt="Diagrama 3 drawio" src="https://github.com/user-attachments/assets/1cea2abf-a6ef-4c0a-a214-a2c8cf4e1708" />
 
