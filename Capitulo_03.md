@@ -41,8 +41,8 @@ El marco estándar de Scrum no funciona si no se asienta sobre unos sólidos pri
 >Según el texto, la diferencia entre ambos conceptos es principalmente funcional.
 Los principios son la base sobre la que se apoyan las prácticas ágiles, es decir, orientan cómo se trabaja en el día a día (por ejemplo, desarrollo incremental o mejora continua).
 
-
 > En cambio, los valores están relacionados con la cultura de la organización, y determinan cómo se comportan las personas y el entorno de trabajo (como la confianza, la claridad o la valoración del talento).
+
 > En resumen, los principios sustentan las prácticas, mientras que los valores sustentan la cultura que permite que esas prácticas funcionen correctamente.
 
 
@@ -54,19 +54,26 @@ Los principios son la base sobre la que se apoyan las prácticas ágiles, es dec
 
 > El gráfico Burn Down se utiliza para monitorizar el avance del trabajo durante un sprint, mostrando cuánto esfuerzo pendiente queda a lo largo del tiempo.
 > Permite detectar de forma temprana posibles desviaciones que puedan afectar a la entrega final.
+
 > Si la línea de avance se mantiene durante varios días muy por encima de la diagonal ideal, indica que el trabajo avanza más lento de lo previsto. Esto suele significar que el sprint ha sido subestimado y que probablemente no se podrá completar en el tiempo establecido.
 
 > **4. Menciona dos alternativas a los "Puntos de Historia" para estimar y por qué algunos equipos prefieren evitarlos.**
 
 > Dos alternativas mencionadas en el texto son:
+
 > Tallas de camiseta (XS, S, M, L, XL)
 Método Ricitos de Oro (demasiado grande, demasiado pequeño, adecuado)
+
 > Algunos equipos prefieren evitar los puntos de historia porque pueden ser malinterpretados como una medida de productividad. Esto puede generar comportamientos negativos, como inflar estimaciones o competir entre equipos.
+
 > Además, al ser una medida relativa, los puntos de historia no son comparables entre equipos, lo que puede causar confusión. Por ello, estas alternativas buscan una estimación más intuitiva y menos propensa a malas interpretaciones.
 
 > **5. ¿Qué es el WIP (Work In Process) en un tablero Kanban y qué problema intenta prevenir?**
+
 > El WIP (Work In Process) es el límite máximo de tareas que pueden estar en una misma fase del proceso al mismo tiempo dentro de un tablero Kanban.
+
 > Su función es evitar que el equipo trabaje en demasiadas tareas simultáneamente, lo que podría generar bloqueos, pérdida de foco o acumulación de trabajo sin terminar.
+
 > De esta forma, el WIP ayuda a prevenir cuellos de botella, retrasos y problemas derivados del multitasking, favoreciendo un flujo de trabajo más equilibrado y eficiente.
 
 </div>
