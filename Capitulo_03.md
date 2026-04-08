@@ -28,7 +28,10 @@ El marco estándar de Scrum no funciona si no se asienta sobre unos sólidos pri
 **Gráfico Burn Down:** Una representación visual que muestra todo el trabajo que queda pendiente de hacer frente al tiempo que queda para que acabe el Sprint. Lo ideal es que la gráfica vaya cayendo de forma escalonada hasta llegar a cero el último día.
 
 **Stakeholders (Interesados):** Cualquier persona externa al equipo Scrum (como clientes, directivos o usuarios finales) que tenga interés en el proyecto, lo financie o le afecte el resultado final.
+
 ## Diagrama conceptual
+<img width="417" height="1300" alt="Diagrama 3 drawio" src="https://github.com/user-attachments/assets/1cea2abf-a6ef-4c0a-a214-a2c8cf4e1708" />
+
 
 ## Preguntas de comprensión
 <div align="justify">
