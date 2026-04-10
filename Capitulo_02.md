@@ -69,3 +69,4 @@ Finalmente, el ciclo se cierra siempre con dos reuniones orientadas puramente a 
 </div>
 
 ## Enlaces de interés
+Página web para realizar el diagrama conceptual: https://app.diagrams.net/
