@@ -76,3 +76,4 @@ Finalmente, el libro distingue entre prácticas y principios: aunque el marco es
 </div>
 
 ## Enlaces de interés
+Página web para realizar el diagrama conceptual: https://app.diagrams.net/
