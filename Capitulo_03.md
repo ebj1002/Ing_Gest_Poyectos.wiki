@@ -79,3 +79,4 @@ Método Ricitos de Oro (demasiado grande, demasiado pequeño, adecuado)
 </div>
 
 ## Enlaces de interés
+Página web para realizar el diagrama conceptual: https://app.diagrams.net/
