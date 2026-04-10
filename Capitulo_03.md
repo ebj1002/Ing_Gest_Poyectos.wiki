@@ -35,7 +35,6 @@ El marco estándar de Scrum no funciona si no se asienta sobre unos sólidos pri
 
 ## Preguntas de comprensión
 <div align="justify">
-
 > **1. ¿Cuál es la diferencia semántica entre "Principios" y "Valores" según el texto?**
 
 >Según el texto, la diferencia entre ambos conceptos es principalmente funcional.
@@ -75,7 +74,6 @@ Método Ricitos de Oro (demasiado grande, demasiado pequeño, adecuado)
 > Su función es evitar que el equipo trabaje en demasiadas tareas simultáneamente, lo que podría generar bloqueos, pérdida de foco o acumulación de trabajo sin terminar.
 
 > De esta forma, el WIP ayuda a prevenir cuellos de botella, retrasos y problemas derivados del multitasking, favoreciendo un flujo de trabajo más equilibrado y eficiente.
-
 </div>
 
 ## Enlaces de interés
